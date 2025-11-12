@@ -56,6 +56,7 @@ class DeviceProvisioningAction extends MobileAction {
                 EspProvisioningRoute.wifiRoute,
                 routeSettings: RouteSettings(arguments: arguments),
               );
+              break;
 
             case 'softap':
               provisioningResult =
@@ -63,6 +64,7 @@ class DeviceProvisioningAction extends MobileAction {
                 EspProvisioningRoute.softApRoute,
                 routeSettings: RouteSettings(arguments: arguments),
               );
+              break;
           }
 
           if (provisioningResult == true) {
